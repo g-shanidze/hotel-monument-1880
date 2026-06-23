@@ -550,6 +550,7 @@ body.menu-open .mobile-menu { opacity: 1; visibility: visible; transform: none; 
   .nav, .header-actions .lang, .header-actions .btn { display: none; }
   .burger { display: block; }
   .header-actions { gap: 6px; }
+  .scroll-cue { display: none; }
 }
 
 /* small helpers */
