@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Your Stay — Hotel Monument 1880, Tbilisi</title>
+<meta name="description" content="Reserve a room at Hotel Monument 1880, a boutique 4-star hotel in central Tbilisi. Choose your dates, pick a room and request your stay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23143541'/><text x='16' y='22' font-family='Georgia' font-size='15' fill='%23c79a52' text-anchor='middle'>M</text></svg>">
+</head>
+<body>
+
+<header class="site-header solid">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>MONUMENT</b><span>1880 · Tbilisi</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="booking.html" aria-current="page">Book</a>
+    </nav>
+    <div class="header-actions">
+      <span class="lang"><b>EN</b> / KA</span>
+      <a href="#book" class="btn btn--brass btn--sm">Reserve</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" aria-label="Mobile">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="booking.html">Book</a>
+  <a href="#book" class="btn btn--brass">Reserve a room</a>
+</nav>
+
+<section class="pagehero" style="min-height:46vh">
+  <div class="pagehero__media"><img src="assets/images/rooftop-view-day.jpg" alt="View over Tbilisi from Monument 1880" fetchpriority="high"></div>
+  <div class="wrap pagehero__inner">
+    <span class="eyebrow center" style="color:var(--brass-2)">Reservations</span>
+    <h1>Book your stay</h1>
+    <p>Tell us when you are coming and which room you would like. We will confirm your reservation personally.</p>
+    <div class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Booking</div>
+  </div>
+</section>
+
+<section class="section" id="book">
+  <div class="wrap">
+    <div class="booking-layout">
+
+      <!-- FORM -->
+      <form class="form" data-booking-form novalidate>
+        <div class="shead reveal" style="margin-bottom:8px">
+          <span class="eyebrow">Step 1</span>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.3em">Dates &amp; guests</h2>
+        </div>
+
+        <div class="form-row three reveal">
+          <div class="field">
+            <label for="checkin">Check in</label>
+            <input id="checkin" type="date" name="checkin" data-default="in" required>
+          </div>
+          <div class="field">
+            <label for="checkout">Check out</label>
+            <input id="checkout" type="date" name="checkout" data-default="out" required>
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests">
+              <option value="1">1 guest</option>
+              <option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shead reveal" style="margin:18px 0 4px">
+          <span class="eyebrow">Step 2</span>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.3em">Choose your room</h2>
+        </div>
+
+        <div class="roompick reveal">
+          <label>
+            <input type="radio" name="room" value="standard-double" data-price="56" data-name="Standard Double" checked>
+            <img src="assets/images/room-standard-double.jpg" alt="">
+            <span><b>Standard Double</b><small>18 m² · 1 double bed · sleeps 2</small></span>
+            <span class="pp">from<br><b>$56</b></span>
+          </label>
+          <label>
+            <input type="radio" name="room" value="superior-double" data-price="84" data-name="Superior Double">
+            <img src="assets/images/room-superior.jpg" alt="">
+            <span><b>Superior Double</b><small>22 m² · 1 double bed · sleeps 2</small></span>
+            <span class="pp">from<br><b>$84</b></span>
+          </label>
+          <label>
+            <input type="radio" name="room" value="deluxe-double" data-price="78" data-name="Deluxe Double">
+            <img src="assets/images/room-deluxe-double.jpg" alt="">
+            <span><b>Deluxe Double</b><small>24 m² · 1 double bed · city view</small></span>
+            <span class="pp">from<br><b>$78</b></span>
+          </label>
+          <label>
+            <input type="radio" name="room" value="double-balcony" data-price="92" data-name="Double with Balcony">
+            <img src="assets/images/suite-family.jpg" alt="">
+            <span><b>Double with Balcony</b><small>26 m² · 1 double bed · private balcony</small></span>
+            <span class="pp">from<br><b>$92</b></span>
+          </label>
+          <label>
+            <input type="radio" name="room" value="standard-triple" data-price="96" data-name="Standard Triple">
+            <img src="assets/images/room-triple.jpg" alt="">
+            <span><b>Standard Triple</b><small>26 m² · 1 double + 1 single · sleeps 3</small></span>
+            <span class="pp">from<br><b>$96</b></span>
+          </label>
+          <label>
+            <input type="radio" name="room" value="deluxe-triple" data-price="112" data-name="Deluxe Triple">
+            <img src="assets/images/stairwell-lounge.jpg" alt="">
+            <span><b>Deluxe Triple</b><small>30 m² · 1 double + 1 single · lounge area</small></span>
+            <span class="pp">from<br><b>$112</b></span>
+          </label>
+        </div>
+
+        <div class="shead reveal" style="margin:18px 0 4px">
+          <span class="eyebrow">Step 3</span>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.3em">Your details</h2>
+        </div>
+
+        <div class="form-row two reveal">
+          <div class="field"><label for="fname">First name</label><input id="fname" name="fname" type="text" required></div>
+          <div class="field"><label for="lname">Last name</label><input id="lname" name="lname" type="text" required></div>
+        </div>
+        <div class="form-row two reveal">
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+        </div>
+        <div class="field reveal">
+          <label for="requests">Special requests <span style="text-transform:none;letter-spacing:0">(optional)</span></label>
+          <textarea id="requests" name="requests" placeholder="Arrival time, airport transfer, dietary notes…"></textarea>
+        </div>
+
+        <div class="notice reveal">No payment is taken now — this sends a reservation request and we confirm availability with you directly. Booking is handled offline for the moment; the form will connect to a live booking engine soon.</div>
+
+        <div class="reveal">
+          <button type="submit" class="btn btn--brass" style="width:100%;padding-block:1.2em">Request reservation</button>
+        </div>
+
+        <div class="notice" data-booking-msg hidden style="border-color:var(--petrol-3);background:#eaf1f1">
+          <strong>Thank you — your request has been noted.</strong><br>
+          This is a front-end demo, so nothing was sent yet. Once connected to our booking engine you will receive an email confirmation within minutes. To reserve right now, call <a href="tel:+995577769444" style="color:var(--brass)">+995 577 769 444</a>.
+        </div>
+      </form>
+
+      <!-- SUMMARY -->
+      <aside>
+        <div class="summary reveal d1">
+          <span class="eyebrow">Your stay</span>
+          <h3 style="margin-top:.4em" data-sum-room>Standard Double</h3>
+          <div class="row"><span>Dates</span><span data-sum-dates>—</span></div>
+          <div class="row"><span>Nights</span><span data-sum-nights>0 nights</span></div>
+          <div class="row"><span>Guests</span><span data-sum-guests>2</span></div>
+          <div class="row"><span>Rate</span><span data-sum-rate>$56 / night</span></div>
+          <div class="row"><span>Subtotal</span><span data-sum-subtotal>$0</span></div>
+          <div class="row"><span>Taxes &amp; fees (18%)</span><span data-sum-tax>$0</span></div>
+          <div class="row total"><span>Estimated total</span><span data-sum-total>$0</span></div>
+          <p class="note">Prices are indicative, per room per night, and confirmed at the time of booking. Breakfast available on request.</p>
+        </div>
+        <div class="summary reveal d2" style="margin-top:18px;background:var(--petrol);color:#f3ece0;border-color:var(--petrol)">
+          <h3 style="color:#fff">Prefer to talk?</h3>
+          <p style="color:rgba(243,236,224,.82);font-size:.92rem;margin-top:6px">Our front desk is open 24 hours. Call or email and we will arrange everything — including airport transfer.</p>
+          <p style="margin-top:14px"><a href="tel:+995577769444" class="textlink" style="color:#fff;border-color:var(--line-light)">+995 577 769 444</a></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <b>MONUMENT 1880</b><span>Tbilisi · Georgia</span>
+        <p>A family-run boutique hotel in a restored 1880 landmark, where old Tbilisi hospitality meets quiet modern comfort.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/people/HOTEL-Monument-1880/61558437945365/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-8h3l.5-3.5H13V8.5c0-1 .3-1.7 1.8-1.7H17V3.7C16.6 3.6 15.3 3.5 14 3.5c-2.9 0-4.8 1.7-4.8 5V10.5H6V14h3.2v8H13z"/></svg></a>
+          <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About us</a><a href="gallery.html">Gallery</a><a href="booking.html">Booking</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Contact</h4><p>M. Gogiberidze St. 1/21<br>Chugureti, Tbilisi 0102</p><a href="tel:+995577769444">+995 577 769 444</a><a href="mailto:reservations@monument1880.ge">reservations@monument1880.ge</a></div>
+      <div class="footer-col"><h4>Newsletter</h4><p style="padding-bottom:8px">Seasonal offers from our rooftop, twice a year.</p>
+        <form class="newsletter" data-newsletter><input type="email" required placeholder="Your email" aria-label="Email address"><button type="submit">Join</button></form>
+        <p style="font-size:.8rem;padding-top:14px">Check-in 14:00 · Check-out 12:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Hotel Monument 1880. All rights reserved.</span><span>Chugureti · Tbilisi · Georgia</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
