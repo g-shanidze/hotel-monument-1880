@@ -1,8 +1,0 @@
-# Cloudflare Pages redirects — https://developers.cloudflare.com/pages/configuration/redirects/
-# Pretty URLs -> .html files
-/home      /index.html    301
-/about     /about.html    301
-/gallery   /gallery.html  301
-/booking   /booking.html  301
-/book      /booking.html  301
-/contact   /contact.html  301
